@@ -1,0 +1,3 @@
+[33ma25cd21[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Security fix: Remove hardcoded API keys and secrets, use environment variables instead
+[33m2efc8e4[m Complete project implementation: React SPA with client-side routing, protected routes, authentication, and AI-powered LinkedIn post analysis
+[33md83795c[m Start repository
